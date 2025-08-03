@@ -1,15 +1,3 @@
-fastapi-murf-tts
-├── app
-│   ├── main.py
-│   ├── api
-│   │   └── tts.py
-│   └── utils
-│       └── murf_client.py
-├── .env
-├── requirements.txt
-├── README.md
-
-fastapi-murf-tts/fastapi-murf-tts/requirements.txt
 fastapi
 uvicorn
 httpx
